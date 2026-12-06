@@ -4,7 +4,7 @@ import pandas as pd
 from datetime import date
 from streamlit_autorefresh import st_autorefresh
 
-API_URL = "http://127.0.0.1:8000"
+API_URL = "https://disney-kids-salon-api.onrender.com"
 
 # ==========================================
 # PAGE SETTINGS
